@@ -1,0 +1,21 @@
+{
+  "llm": {
+    "provider": "siliconflow",
+    "model": "Qwen/Qwen3-14B",
+    "api_key": "sk-gqksfyzhkwpqucnlhbmtzhgwtghdgkzwjnbpzkgbxwdamsuy",
+    "base_url": "https://api.siliconflow.com/v1",
+    "temperature": 0.7,
+    "max_tokens": 4096,
+    "timeout": "60s"
+  },
+  "memory": {
+    "max_messages": 40,
+    "window_size": 20,
+    "persist_path": "./memory.db"
+  },
+  "tools": [],
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080
+  }
+}
